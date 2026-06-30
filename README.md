@@ -139,8 +139,8 @@ This project uses the **TMDB 5000 Movies Dataset**, which includes:
 
 ## 👩‍💻 Author
 
-**Khushi Jain**
+**Khushi Jainth**
 
 B.Tech Engineering Student
 
-Passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development.
+Passionate about Artificial Intelligence, Machine Learning, and Deep Learning.

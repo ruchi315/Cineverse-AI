@@ -8,13 +8,14 @@ Cineverse AI is a content-based movie recommendation system that suggests simila
 
 ## ✨ Features
 
-* 🎥 Recommend movies similar to a selected movie
-* 🎭 Browse recommendations by genre
-* ⚡ High-performance FastAPI backend
-* 🖥️ Interactive Streamlit web interface
-* 🤖 Content-Based Recommendation Engine using Cosine Similarity
-* 📊 Clean and intuitive user interface
-
+- 🎥 Recommend movies similar to a selected movie
+- 🎭 Browse recommendations by genre
+- ⚡ High-performance FastAPI backend
+- 🖥️ Interactive Streamlit web interface
+- 🤖 Content-Based Recommendation Engine using Cosine Similarity
+- 🔎 Feature extraction using TF-IDF and Count Vectorisation
+- 📊 Clean and intuitive user interface
+- 🚀 Average recommendation latency of **4.26 ms**
 ---
 
 ## 🛠️ Tech Stack
